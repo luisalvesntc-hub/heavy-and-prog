@@ -1,0 +1,90 @@
+{
+  "generated_at": "2026-12-05T03:21:34+00:00",
+  "week_of": "2026-12-11",
+  "window_start": "2026-12-05",
+  "window_end": "2026-12-11",
+  "count": 2,
+  "releases": [
+    {
+      "artist": "Team Alice",
+      "album": "Team Alice",
+      "cover": "https://coverartarchive.org/release-group/6e9bcd41-2146-4d58-8718-361c6945238e/front-500",
+      "release_date": "2026-12-11",
+      "album_type": "Album",
+      "genres": [
+        "emo",
+        "math rock"
+      ],
+      "sources": [
+        "musicbrainz"
+      ],
+      "source_url": "https://musicbrainz.org/release-group/6e9bcd41-2146-4d58-8718-361c6945238e",
+      "band_url": "https://musicbrainz.org/artist/c1c170b5-65d7-4655-82b9-8f6371c29337",
+      "ma_url": "",
+      "wikipedia_url": "",
+      "mb_url": "https://musicbrainz.org/artist/c1c170b5-65d7-4655-82b9-8f6371c29337",
+      "pa_url": "",
+      "bio_url": "https://musicbrainz.org/artist/c1c170b5-65d7-4655-82b9-8f6371c29337",
+      "score": 0.0,
+      "score_components": {
+        "ma_score": 0.0,
+        "wiki": 0.0,
+        "age": 0.0
+      },
+      "articles": [],
+      "tracklist": [],
+      "spotify": "spotify:search:Team+Alice+Team+Alice",
+      "youtube_music": "https://music.youtube.com/search?q=Team+Alice+Team+Alice",
+      "bandcamp": "https://bandcamp.com/search?q=Team+Alice+Team+Alice",
+      "discogs": "https://www.discogs.com/search/?q=Team+Alice+Team+Alice&type=release",
+      "reviews": {
+        "aoty": "https://www.albumoftheyear.org/search/?q=Team+Alice+Team+Alice",
+        "metacritic": "https://www.metacritic.com/search/Team+Alice+Team+Alice/?category=2",
+        "sputnik": "https://www.sputnikmusic.com/search_results.php?search_in=Albums&search_text=Team+Alice+Team+Alice",
+        "rym": "https://rateyourmusic.com/search?searchterm=Team+Alice+Team+Alice&searchtype=l"
+      }
+    },
+    {
+      "artist": "Void Sector Zero",
+      "album": "Dead Space Enigma",
+      "cover": "https://coverartarchive.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187/front-500",
+      "release_date": "2026-12-11",
+      "album_type": "Album",
+      "genres": [
+        "death metal",
+        "metal",
+        "progressive metal",
+        "technical death metal",
+        "thrash metal"
+      ],
+      "sources": [
+        "musicbrainz"
+      ],
+      "source_url": "https://musicbrainz.org/release-group/42ddc397-6be5-4f89-b688-9f8d4f5cf187",
+      "band_url": "https://musicbrainz.org/artist/c42de87c-8f8f-4dcc-ae57-0164f40cdda1",
+      "ma_url": "",
+      "wikipedia_url": "",
+      "mb_url": "https://musicbrainz.org/artist/c42de87c-8f8f-4dcc-ae57-0164f40cdda1",
+      "pa_url": "",
+      "bio_url": "https://musicbrainz.org/artist/c42de87c-8f8f-4dcc-ae57-0164f40cdda1",
+      "score": 0.0,
+      "score_components": {
+        "ma_score": 0.0,
+        "wiki": 0.0,
+        "age": 0.0
+      },
+      "articles": [],
+      "tracklist": [],
+      "spotify": "spotify:search:Void+Sector+Zero+Dead+Space+Enigma",
+      "youtube_music": "https://music.youtube.com/search?q=Void+Sector+Zero+Dead+Space+Enigma",
+      "bandcamp": "https://bandcamp.com/search?q=Void+Sector+Zero+Dead+Space+Enigma",
+      "discogs": "https://www.discogs.com/search/?q=Void+Sector+Zero+Dead+Space+Enigma&type=release",
+      "reviews": {
+        "aoty": "https://www.albumoftheyear.org/search/?q=Void+Sector+Zero+Dead+Space+Enigma",
+        "metacritic": "https://www.metacritic.com/search/Void+Sector+Zero+Dead+Space+Enigma/?category=2",
+        "sputnik": "https://www.sputnikmusic.com/search_results.php?search_in=Albums&search_text=Void+Sector+Zero+Dead+Space+Enigma",
+        "rym": "https://rateyourmusic.com/search?searchterm=Void+Sector+Zero+Dead+Space+Enigma&searchtype=l"
+      }
+    }
+  ]
+}
